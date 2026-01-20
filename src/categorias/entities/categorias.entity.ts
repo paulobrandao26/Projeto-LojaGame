@@ -8,7 +8,7 @@ export class Categoria {
   id: number;
 
   @IsNotEmpty()
-  @Column({ length: 255, nullable: false })
+  @Column({ length: 500, nullable: false })
   descricao: string;
 
   @OneToMany(() => produtos, (produtos) => produtos.categorias)

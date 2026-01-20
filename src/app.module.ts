@@ -22,6 +22,7 @@ import { AppService } from './app.service';
     }),
     ProdutosModule,
     CategoriasModule,
+    AppModule,
   ],
   controllers: [AppController],
   providers: [AppService],
